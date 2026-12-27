@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-motion-dark.png">
-  <img src="assets/portfolio-motion-light.png" alt="AnLi — AI agents, developer tools and open source. Python, Rust, TypeScript and Java." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/portfolio-java-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-java-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-java-motion-dark.png">
+  <img src="assets/portfolio-java-motion-light.png" alt="AnLi — AI agents, developer tools and open source. Python, Rust, TypeScript and Java." width="100%">
 </picture>
 
 I learn how software works by reading its source, building things, and solving real problems in open source projects.
