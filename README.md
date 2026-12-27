@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png">
-  <img src="assets/portfolio-light.png" alt="AnLi — AI agents and developer tools. Python, Rust and TypeScript." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-motion-dark.png">
+  <img src="assets/portfolio-motion-light.png" alt="AnLi — AI agents, developer tools and open source. Python, Rust and TypeScript." width="100%">
 </picture>
 
 I learn how software works by reading its source, building things, and solving real problems in open source projects.
@@ -25,6 +27,17 @@ Tool calling, multi-agent collaboration, memory, and model integration.
 
 Editor internals, terminal interfaces, and robust software engineering.
 
+### Contribution activity
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity-still-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-still-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-motion-dark.png">
+  <img src="assets/activity-motion-light.png" alt="Animated public contribution calendar from December 28, 2025 to December 27, 2026." width="100%">
+</picture>
+
+<sub>Public activity snapshot · Dec 27, 2026</sub>
+
 ---
 
-[Repositories](https://github.com/1519628316?tab=repositories) · [Contribution activity](https://github.com/1519628316?tab=overview)
+[Repositories](https://github.com/1519628316?tab=repositories) · [Current contribution activity](https://github.com/1519628316?tab=overview)
