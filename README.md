@@ -8,7 +8,10 @@
 I learn how software works by reading its source, building things, and solving real problems in open source projects.
 
 <p>
-  <img src="assets/wolffy-sticker.png" alt="灰太狼 (Wolffy) sticker with his orange patch cap" width="76" height="76" align="middle">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/wolffy-sticker.png">
+    <img src="assets/wolffy-sticker-motion.png" alt="灰太狼 (Wolffy) sticker with his orange patch cap" width="76" height="76" align="middle">
+  </picture>
   &nbsp;<strong>灰太狼 (Wolffy)</strong> fan
 </p>
 
