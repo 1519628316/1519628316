@@ -7,6 +7,11 @@
 
 I learn how software works by reading its source, building things, and solving real problems in open source projects.
 
+<p>
+  <img src="assets/wolffy-sticker.png" alt="灰太狼 (Wolffy) sticker with his orange patch cap" width="76" height="76" align="middle">
+  &nbsp;<strong>灰太狼 (Wolffy)</strong> fan
+</p>
+
 ### Selected contributions
 
 **[Tern](https://github.com/stencil-hq/tern)** · Merged pull requests
