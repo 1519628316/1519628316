@@ -39,13 +39,13 @@ Editor internals, terminal interfaces, and robust software engineering.
 
 <!-- contribution-calendar:start -->
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity-28ce3414351e-still-dark.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-28ce3414351e-still-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-28ce3414351e-motion-dark.png">
-  <img src="assets/activity-28ce3414351e-motion-light.png" alt="Public GitHub contribution calendar from 2025-12-28 through 2026-12-28." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity-dedb1234e129-still-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-dedb1234e129-still-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dedb1234e129-motion-dark.png">
+  <img src="assets/activity-dedb1234e129-motion-light.png" alt="Public GitHub contribution calendar from 2025-12-28 through 2026-12-29." width="100%">
 </picture>
 
-<sub>99 public contributions · Latest activity: Dec 28, 2026 (22)</sub>
+<sub>122 public contributions · Latest activity: Dec 29, 2026 (18)</sub>
 <!-- contribution-calendar:end -->
 
 ---
