@@ -51,10 +51,11 @@ class ContributionCalendar(HTMLParser):
             count = 0 if amount == "No" else int(amount.replace(",", ""))
             days.append((day, level, count))
         days.sort()
-        if not 365 <= len(days) <= 367 or any(
+        # GitHub can start the rolling year up to six days early to fill the first week.
+        if not 365 <= len(days) <= 373 or any(
             (following[0] - current[0]).days != 1 for current, following in zip(days, days[1:])
         ):
-            raise ValueError("Expected a complete rolling year of daily contributions")
+            raise ValueError(f"Expected a complete rolling year of daily contributions, got {len(days)} cells")
         today = datetime.now(UTC).date()
         if (today - days[-1][0]).days > 1:
             raise ValueError(f"GitHub returned stale contribution data through {days[-1][0]}")
@@ -66,9 +67,10 @@ def render(directory, prefix, theme, days):
     first = days[0][0].toordinal()
     sunday = first - first % 7
     columns = (days[-1][0].toordinal() - sunday) // 7 + 1
-    step, size = 22, 16
-    left = (1200 - ((columns - 1) * step + size)) // 2
-    canvas = Image.new("RGBA", (1200, 193))
+    width = 1200
+    step, size = min(22, width // columns), 16
+    left = (width - ((columns - 1) * step + size)) // 2
+    canvas = Image.new("RGBA", (width, 193))
     draw = ImageDraw.Draw(canvas)
     font = ImageFont.load_default(size=19)
     path = []
@@ -76,7 +78,9 @@ def render(directory, prefix, theme, days):
         week, weekday = divmod(day.toordinal() - sunday, 7)
         x, y = left + week * step, 36 + weekday * step
         if day.day == 1:
-            draw.text((x, 8), day.strftime("%b"), font=font, fill=muted, anchor="lt")
+            label = day.strftime("%b")
+            label_x = min(x, width - font.getbbox(label)[2] - 4)
+            draw.text((label_x, 8), label, font=font, fill=muted, anchor="lt")
         draw.rounded_rectangle((x, y, x + size, y + size), radius=4, fill=palette[level])
         path.append((week, weekday, x, y))
     canvas.save(directory / f"{prefix}-still-{theme}.png", optimize=True)
