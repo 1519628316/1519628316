@@ -35,19 +35,6 @@ Tool calling, multi-agent collaboration, memory, and model integration.
 
 Editor internals, terminal interfaces, and robust software engineering.
 
-### Contribution activity
-
-<!-- contribution-calendar:start -->
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/activity-429b921e1ea6-still-dark.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-429b921e1ea6-still-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-429b921e1ea6-motion-dark.png">
-  <img src="assets/activity-429b921e1ea6-motion-light.png" alt="Public GitHub contribution calendar from 2025-12-28 through 2027-01-01." width="100%">
-</picture>
-
-<sub>219 public contributions · Latest activity: Dec 31, 2026 (23)</sub>
-<!-- contribution-calendar:end -->
-
 ---
 
 [Repositories](https://github.com/1519628316?tab=repositories) · [Current contribution activity](https://github.com/1519628316?tab=overview)
